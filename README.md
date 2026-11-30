@@ -41,4 +41,4 @@ python manage.py runserver
 | `/courses/` | Liste des cours |
 | `/about/` | Présentation de l'école |
 
-# Abou Sow
+# Arwa Sy ABDP7
